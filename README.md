@@ -125,7 +125,7 @@ const jaime = {
 | **[Enricci Propiedades](https://github.com/superjai3/EnricciPropiedades.com.ar)** | Portal de **inmobiliaria**: catálogo de propiedades con panel de carga, procesado de imágenes con ImageSharp, base **SQLite + EF Core** y despliegue como servicio **systemd** en **Oracle Cloud** (Ubuntu 24.04). | `C#` · `.NET 8` · `Razor Pages` · `EF Core` |
 | **SISU-NAILS** *(privado)* | Web de salón de belleza con guía interactiva de tratamientos, cuentas de clienta, **agenda con disponibilidad real**, blog y panel de administración. Despliegue automático por **GitHub Actions → SFTP**. | `PHP` · `MySQL` · `JS` · `CSS` |
 | **Reprograma Tu Belleza** *(privado)* | Sitio de servicios con formularios, envío **SMTP** y **CSP estricta**, sin build tools ni dependencias. | `PHP` · `MySQL` · `JS` |
-| **Q-Arte Moda Italiana** · **Vi-Ascheesman** *(privados)* | Sitios de negocio a medida. | `Web` |
+| **Vi-Ascheesman** *(privado)* | Sitios de negocio a medida. | `Web` |
 
 **Cómo trabajo estos encargos:** hablo con quien lo va a usar, no con un pliego. Sin frameworks pesados cuando no hacen falta, hosting barato que el cliente pueda pagar, y **despliegue automatizado** para que publicar no dependa de mí.
 
